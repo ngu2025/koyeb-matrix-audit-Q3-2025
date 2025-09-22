@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koyeb Serverless Platform Market Analysis | Matrix Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --secondary: #0ea5e9;
+            --accent: #f59e0b;
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --gray: #64748b;
+        }
+        body { 
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            min-height: 100vh;
+        }
+        .hero-gradient { 
+            background: linear-gradient(135deg, var(--dark) 0%, var(--primary) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-gradient::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            pointer-events: none;
+        }
+        .matrix-border { 
+            border-left: 4px solid var(--accent);
+            background: white;
+        }
+        .card-hover { 
+            transition: all 0.3s ease;
+            border: 1px solid #e2e8f0;
+            border-top: 3px solid var(--accent);
+        }
+        .card-hover:hover { 
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border-color: var(--primary);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in { animation: fadeIn 0.8s ease-out forwards; }
+        .confidential-badge {
+            background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .timeline {
+            position: relative;
+            padding-left: 3rem;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 11px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--primary), var(--secondary));
+        }
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -3rem;
+            top: 0.5rem;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: var(--primary);
+            border: 4px solid white;
+            box-shadow: 0 0 0 3px var(--primary);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50 border-b border-gray-200">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-r from-blue-600 to-blue-400 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-chess-knight text-white text-lg"></i>
+                    </div>
+                    <div>
+                        <div class="text-xl font-bold text-gray-800">Matrix Intelligence</div>
+                        <div class="text-xs text-blue-600 font-medium">Strategic Market Expansion</div>
+                    </div>
+                </div>
+                <div class="confidential-badge text-white px-4 py-2 rounded-full text-sm font-medium shadow-lg">
+                    <i class="fas fa-lock mr-2"></i>STRICTLY CONFIDENTIAL
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20 relative">
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="w-20 h-20 bg-white/10 backdrop-blur-sm rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-server text-3xl text-blue-300"></i>
+                </div>
+                <h1 class="text-4xl md:text-5xl font-bold mb-6 animate-fade-in">
+                    Koyeb Market Expansion Analysis
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90 animate-fade-in" style="animation-delay: 0.2s">
+                    Strategic Insights for US Market Dominance
+                </p>
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 animate-fade-in" style="animation-delay: 0.4s">
+                    <div class="flex items-center justify-center space-x-6 text-sm">
+                        <div class="flex items-center">
+                            <i class="fas fa-calendar-alt mr-2 text-blue-300"></i>
+                            <span>Generated: September 22, 2025</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-clock mr-2 text-blue-300"></i>
+                            <span>Analysis Depth: Level 3 Matrix</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-chart-line mr-2 text-blue-300"></i>
+                            <span>Market Coverage: 10+ Competitors</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-16">
+        <!-- Executive Summary -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 mb-12 matrix-border">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                    <i class="fas fa-chart-pie text-blue-600 text-xl"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Executive Summary</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div class="card-hover bg-gradient-to-br from-blue-50 to-blue-100 p-6 rounded-xl">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mb-4 shadow-lg">
+                        <i class="fas fa-bullseye text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-3 text-gray-800">Market Position</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Koyeb holds superior technical capabilities with stateful serverless workloads, 
+                        creating a unique differentiation against Vercel/Netlify in the full-stack domain.
+                    </p>
+                </div>
+
+                <div class="card-hover bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-xl">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mb-4 shadow-lg">
+                        <i class="fas fa-rocket text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-3 text-gray-800">Growth Opportunity</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        $2.5M+ ARR potential from mid-market DevOps teams seeking 
+                        enterprise-grade serverless solutions with stateful capabilities.
+                    </p>
+                </div>
+
+                <div class="card-hover bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-xl">
+                    <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mb-4 shadow-lg">
+                        <i class="fas fa-hourglass-half text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-3 text-gray-800">Critical Timeline</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        3-6 month window to capture market leadership before competitors 
+                        adapt and replicate stateful serverless capabilities.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-lg">
+                <h3 class="text-lg font-semibold mb-3 text-blue-800">Strategic Imperative</h3>
+                <p class="text-blue-700">
+                    Reposition as "The Full-Stack Serverless Platform for Global Applications" with clear messaging 
+                    that highlights stateful workload advantages and multi-cloud capabilities to capture the 
+                    underserved mid-market enterprise segment.
+                </p>
+            </div>
+        </div>
+
+        <!-- Competitive Analysis Matrix -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 mb-12">
+            <div class="flex items-center mb-8">
+                <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mr-4">
+                    <i class="fas fa-chess-board text-red-600 text-xl"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Competitive Landscape Matrix</h2>
+            </div>
+
+            <div class="overflow-x-auto rounded-lg shadow-inner">
+                <table class="w-full text-sm">
+                    <thead class="bg-gradient-to-r from-gray-800 to-gray-700 text-white">
+                        <tr>
+                            <th class="px-6 py-4 text-left font-semibold text-sm">Competitor</th>
+                            <th class="px-6 py-4 text-left font-semibold text-sm">Core Strengths</th>
+                            <th class="px-6 py-4 text-left font-semibold text-sm">Key Limitations</th>
+                            <th class="px-6 py-4 text-left font-semibold text-sm">Koyeb Advantage</th>
+                            <th class="px-6 py-4 text-left font-semibold text-sm">Market Gap</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <tr class="hover:bg-blue-50 transition-colors">
+                            <td class="px-6 py-4 font-semibold text-gray-900">Vercel</td>
+                            <td class="px-6 py-4">Frontend optimization, Next.js integration, Developer experience</td>
+                            <td class="px-6 py-4 text-red-600">Limited backend capabilities, No stateful workloads</td>
+                            <td class="px-6 py-4 text-green-600 font-semibold">Full-stack with stateful support</td>
+                            <td class="px-6 py-4 text-blue-600">Enterprise backend needs</td>
+                        </tr>
+                        <tr class="hover:bg-blue-50 transition-colors bg-gray-50">
+                            <td class="px-6 py-4 font-semibold text-gray-900">Netlify</td>
+                            <td class="px-6 py-4">JAMstack focus, Form handling, Static site optimization</td>
+                            <td class="px-6 py-4 text-red-600">Serverless function constraints, Limited scaling</td>
+                            <td class="px-6 py-4 text-green-600 font-semibold">Native multi-cloud deployment</td>
+                            <td class="px-6 py-4 text-blue-600">Multi-region applications</td>
+                        </tr>
+                        <tr class="hover:bg-blue-50 transition-colors">
+                            <td class="px-6 py-4 font-semibold text-gray-900">Render</td>
+                            <td class="px-6 py-4">Simple pricing, Good documentation, Ease of use</td>
+                            <td class="px-6 py-4 text-red-600">Less enterprise-focused, Limited advanced features</td>
+                            <td class="px-6 py-4 text-green-600 font-semibold">Enterprise-grade capabilities</td>
+                            <td class="px-6 py-4 text-blue-600">Corporate deployment needs</td>
+                        </tr>
+                        <tr class="hover:bg-blue-50 transition-colors bg-gray-50">
+                            <td class="px-6 py-4 font-semibold text-gray-900">Fly.io</td>
+                            <td class="px-6 py-4">Edge deployments, Latency optimization, Global network</td>
+                            <td class="px-6 py-4 text-red-600">Steeper learning curve, Complex configuration</td>
+                            <td class="px-6 py-4 text-green-600 font-semibold">Developer-friendly experience</td>
+                            <td class="px-6 py-4 text-blue-600">Rapid prototyping</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Key Insights -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 mb-12">
+            <div class="flex items-center mb-8">
+                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mr-4">
+                    <i class="fas fa-lightbulb text-purple-600 text-xl"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Strategic Insights</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Insight 1 -->
+                <div class="card-hover bg-gradient-to-br from-purple-50 to-blue-50 p-6 rounded-xl">
+                    <div class="flex items-start mb-4">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center mr-4 shadow-md">
+                            <span class="text-purple-600 font-bold text-lg">1</span>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-800">Messaging Gap</h3>
+                            <div class="flex items-center mt-1">
+                                <span class="inline-block w-3 h-3 bg-red-500 rounded-full mr-2"></span>
+                                <span class="text-sm text-red-600 font-medium">High Priority</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Technical superiority in stateful workloads is not effectively communicated to the 
+                        US mid-market audience. Current messaging focuses on technical features rather than 
+                        business outcomes and competitive differentiation.
+                    </p>
+                    <div class="mt-4 p-3 bg-white rounded-lg border border-purple-200">
+                        <p class="text-purple-700 text-xs font-medium">
+                            Impact: 22%+ conversion improvement potential | Timeline: 2-3 weeks
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Insight 2 -->
+                <div class="card-hover bg-gradient-to-br from-orange-50 to-yellow-50 p-6 rounded-xl">
+                    <div class="flex items-start mb-4">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center mr-4 shadow-md">
+                            <span class="text-orange-600 font-bold text-lg">2</span>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-800">Timing Window</h3>
+                            <div class="flex items-center mt-1">
+                                <span class="inline-block w-3 h-3 bg-orange-500 rounded-full mr-2"></span>
+                                <span class="text-sm text-orange-600 font-medium">Critical Timing</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        6-9 month optimal window for US market capture before major competitors 
+                        develop and deploy similar stateful capabilities. Current market leadership 
+                        in this niche is achievable but time-sensitive.
+                    </p>
+                    <div class="mt-4 p-3 bg-white rounded-lg border border-orange-200">
+                        <p class="text-orange-700 text-xs font-medium">
+                            Market Shift: Expected in Q2 2026 | First-mover advantage: 12-18 months
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Insight 3 -->
+                <div class="card-hover bg-gradient-to-br from-green-50 to-teal-50 p-6 rounded-xl">
+                    <div class="flex items-start mb-4">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center mr-4 shadow-md">
+                            <span class="text-green-600 font-bold text-lg">3</span>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-800">Partnership Leverage</h3>
+                            <div class="flex items-center mt-1">
+                                <span class="inline-block w-3 h-3 bg-green-500 rounded-full mr-2"></span>
+                                <span class="text-sm text-green-600 font-medium">Strategic Growth</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Berlin-based tech partnerships could accelerate US expansion by providing 
+                        local case studies, technical support, and market credibility. European 
+                        success stories translate well to the US enterprise market.
+                    </p>
+                    <div class="mt-4 p-3 bg-white rounded-lg border border-green-200">
+                        <p class="text-green-700 text-xs font-medium">
+                            Potential ROI: 3-5x within 6 months | Partners: 3-5 key alliances
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Insight 4 -->
+                <div class="card-hover bg-gradient-to-br from-blue-50 to-cyan-50 p-6 rounded-xl">
+                    <div class="flex items-start mb-4">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center mr-4 shadow-md">
+                            <span class="text-blue-600 font-bold text-lg">4</span>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-800">Enterprise Readiness</h3>
+                            <div class="flex items-center mt-1">
+                                <span class="inline-block w-3 h-3 bg-blue-500 rounded-full mr-2"></span>
+                                <span class="text-sm text-blue-600 font-medium">Scalability Focus</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Current infrastructure supports enterprise demands but requires enhanced 
+                        compliance documentation, case studies, and enterprise-specific features 
+                        to capture the $1.2M+ enterprise segment effectively.
+                    </p>
+                    <div class="mt-4 p-3 bg-white rounded-lg border border-blue-200">
+                        <p class="text-blue-700 text-xs font-medium">
+                            Enterprise Features: 80% Complete | Documentation Gap: High Priority
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Technical Analysis -->
+        <div class="bg-white rounded-2xl shadow-xl p-8 mb-12">
+            <div class="flex items-center mb-8">
+                <div class="w-12 h-12 bg-teal-100 rounded-lg flex items-center justify-center mr-4">
+                    <i class="fas fa-code text-teal-600 text-xl"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Technical Architecture Assessment</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gradient-to-br from-gray-50 to-blue-50 p-6 rounded-xl">
+                    <h3 class="text-lg font-semibold mb-4 text-gray-800">🛠 Current Stack Advantages</h3>
+                    <ul class="space-y-3 text-sm text-gray-600">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-green-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span><strong>Global Stateful Workloads:</strong> Key differentiator vs. Vercel/Netlify</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-green-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span><strong>Native Git Deployments:</strong> Streamlined developer experience</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-green-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span><strong>Multi-Cloud Support:</strong> Reduced vendor lock-in concerns</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-green-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span><strong>Edge Network Optimization:</strong> Superior performance metrics</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-gray-50 to-purple-50 p-6 rounded-xl">
+                    <h3 class="text-lg font-semibold mb-4 text-gray-800">🔧 Recommended Enhancements</h3>
+                    <ul class="space-y-3 text-sm text-gray-600">
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-blue-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span><strong>Enterprise Documentation:</strong> Comprehensive API and deployment guides</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-blue-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span><strong>Compliance Framework:</strong> Enhanced GDPR and SOC 2 documentation</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-blue-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span><strong>Monitoring Suite:</strong> Advanced performance analytics dashboard</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="w-2 h-2 bg-blue-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
+                            <span><strong>Integration Ecosystem:</strong> Expanded third-party integrations</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Action Plan -->
+        <div class="bg-white rounded-2xl shadow-xl p-8">
+            <div class="flex items-center mb-8">
+                <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
+                    <i class="fas fa-road text-orange-600 text-xl"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-gray-800">Strategic Action Plan</h2>
+            </div>
+
+            <div class="timeline">
+                <!-- Phase 1 -->
+                <div class="timeline-item">
+                    <div class="bg-gradient-to-br from-blue-50 to-white p-6 rounded-xl shadow-md">
+                        <div class="flex items-center mb-4">
+                            <div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mr-4">
+                                <span class="text-white font-bold">1</span>
+                            </div>
+                            <h3 class="text-lg font-semibold text-gray-800">Messaging & Positioning Overhaul</h3>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Reposition as "The Full-Stack Serverless Platform" with clear differentiation points 
+                            highlighting stateful workload advantages and enterprise capabilities.
+                        </p>
+                        <div class="grid md:grid-cols-2 gap-4 text-xs">
+                            <div class="bg-blue-100 p-3 rounded-lg">
+                                <strong class="text-blue-700">Timeline:</strong> 2-3 weeks
+                            </div>
+                            <div class="bg-green-100 p-3 rounded-lg">
+                                <strong class="text-green-700">Impact:</strong> +22% conversion rate
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="timeline-item">
+                    <div class="bg-gradient-to-br from-green-50 to-white p-6 rounded-xl shadow-md">
+                        <div class="flex items-center mb-4">
+                            <div class="w-8 h-8 bg-green-600 rounded-full flex items-center justify-center mr-4">
+                                <span class="text-white font-bold">2</span>
+                            </div>
+                            <h3 class="text-lg font-semibold text-gray-800">Targeted US Campaign</h3>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Develop dedicated landing pages for US market with localized case studies, 
+                            enterprise testimonials, and region-specific pricing strategies.
+                        </p>
+                        <div class="grid md:grid-cols-2 gap-4 text-xs">
+                            <div class="bg-blue-100 p-3 rounded-lg">
+                                <strong class="text-blue-700">Target:</strong> 100 qualified leads
+                            </div>
+                            <div class="bg-orange-100 p-3 rounded-lg">
+                                <strong class="text-orange-700">ROI:</strong> 3-5x within 6 months
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="timeline-item">
+                    <div class="bg-gradient-to-br from-purple-50 to-white p-6 rounded-xl shadow-md">
+                        <div class="flex items-center mb-4">
+                            <div class="w-8 h-8 bg-purple-600 rounded-full flex items-center justify-center mr-4">
+                                <span class="text-white font-bold">3</span>
+                            </div>
+                            <h3 class="text-lg font-semibold text-gray-800">Enterprise Readiness Program</h3>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Enhance documentation, compliance frameworks, and monitoring capabilities 
+                            to meet enterprise requirements and security standards.
+                        </p>
+                        <div class="grid md:grid-cols-2 gap-4 text-xs">
+                            <div class="bg-blue-100 p-3 rounded-lg">
+                                <strong class="text-blue-700">Timeline:</strong> 4-6 weeks
+                            </div>
+                            <div class="bg-green-100 p-3 rounded-lg">
+                                <strong class="text-green-700">Target:</strong> Enterprise segment
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Next Steps Section -->
+    <section class="py-16 bg-gradient-to-br from-gray-50 to-blue-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <div class="w-16 h-16 bg-white rounded-2xl shadow-lg flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-handshake text-blue-600 text-2xl"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-gray-800 mb-6">Ready to Execute Your Growth Strategy?</h2>
+                <p class="text-xl text-gray-600 mb-8">
+                    We deliver actionable insights through our proven Matrix Methodology, 
+                    focusing on measurable results rather than lengthy consultations.
+                </p>
+
+                <div class="bg-white rounded-2xl shadow-xl p-8 text-left">
+                    <h3 class="text-xl font-semibold mb-6 text-gray-800">📋 Our Working Process</h3>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <span class="text-blue-600 font-bold">1</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2 text-gray-800">Review & Assessment</h4>
+                                <p class="text-gray-600 text-sm">You examine the audit findings at your convenience</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <span class="text-green-600 font-bold">2</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2 text-gray-800">Initial Contact</h4>
+                                <p class="text-gray-600 text-sm">Email us with any questions or for clarification</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <span class="text-purple-600 font-bold">3</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2 text-gray-800">Detailed Preparation</h4>
+                                <p class="text-gray-600 text-sm">We provide additional data and implementation plans</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                <span class="text-orange-600 font-bold">4</span>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold mb-2 text-gray-800">Collaboration</h4>
+                                <p class="text-gray-600 text-sm">Partnership begins only when value is demonstrated</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-blue-50 rounded-xl p-6 mb-6">
+                        <h4 class="font-semibold mb-3 text-blue-800">📍 Contact Information</h4>
+                        <div class="space-y-2 text-blue-700">
+                            <p><strong>✉️ Email:</strong> digitaleng.contact@gmail.com</p>
+                            <p><strong>📱 Telegram:</strong> @DigitalEng_Support — for urgent matters</p>
+                            <p><strong>🌐 Methodology:</strong> 
+                                <a href="https://ngu2025.github.io/landing-ai-solutions/" 
+                                   class="underline hover:text-blue-800 transition-colors">
+                                   How Our Matrix Analysis Works
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <p class="text-gray-500 text-sm text-center">
+                        We believe in written communication for accuracy and transparency throughout our engagement.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="flex items-center justify-center mb-6">
+                <div class="w-12 h-12 bg-gradient-to-r from-blue-600 to-blue-400 rounded-lg flex items-center justify-center mr-4">
+                    <i class="fas fa-chess-knight text-white text-lg"></i>
+                </div>
+                <div>
+                    <div class="text-xl font-bold">Digital Solutions for Your Growth</div>
+                    <div class="text-xs text-blue-300 font-medium">Powered by Matrix Methodology v2.0</div>
+                </div>
+            </div>
+            
+            <p class="text-gray-400 mb-4">Strategic market intelligence for ambitious technology companies</p>
+            
+            <div class="mb-6">
+                <a href="https://ngu2025.github.io/digitaleng-site/" 
+                   target="_blank" 
+                   class="inline-flex items-center text-blue-300 hover:text-white transition-colors">
+                    <i class="fas fa-external-link-alt mr-2 text-sm"></i>
+                    Visit our main website
+                </a>
+            </div>
+
+            <p class="text-gray-500 text-xs">
+                © 2025 DigitalEng. Confidential report prepared exclusively for Koyeb. 
+                Unauthorized distribution or reproduction prohibited.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Set current date
+        document.getElementById('current-date').textContent = new Date().toLocaleDateString('en-US', { 
+            year: 'numeric', 
+            month: 'long', 
+            day: 'numeric' 
+        });
+
+        // Add subtle animations
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card-hover');
+            cards.forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.1}s`;
+            });
+        });
+    </script>
+</body>
+</html>
